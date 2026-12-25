@@ -78,7 +78,7 @@ flowchart LR
 | 2 | **Kelvin** | Exploit & Bypass Specialist | `sqli_login.py`, `webshell.php`, `c99.php` | Mengeksekusi SQL Injection bypass pada `POST /login.php` untuk memperoleh sesi admin (`cookie.txt`) serta menyiapkan payload web shell. |
 | 3 | **Arsa** | Toolsmith & Deployer | `upload_webshell.py`, `shell.php` | Mengembangkan skrip otomatisasi Python Red Team dan menjalankan unggah web shell ke server `v1` dengan spoofing `Content-Type: image/jpeg`. |
 | 4 | **Ali** | Team Lead & Defacing Specialist | `deface_page.html`, `deface.py` | Mengoordinasikan alur serangan Red Team, merancang `deface_page.html`, dan mengeksekusi penimpaan `index.php` melalui web shell atau `deface.py`. |
-| 5 | **Lutfi** | Post-Exploitation & PoC Docs | `db_exfil.py`, `POC_REPORT.md` | Mengeksekusi ekstraksi basis data `portal.db` (`stolen_portal.db`), membongkar kredensial plaintext (`stolen_credentials.txt`), dan menyusun laporan PoC. |
+| 5 | **Lutfi** | Post-Exploitation, PoC & Video Red Team | `db_exfil.py`, `POC_REPORT.md` | Mengeksekusi ekstraksi basis data `portal.db` (`stolen_portal.db`), membongkar kredensial plaintext (`stolen_credentials.txt`), menyusun laporan PoC, dan **merekam layar sisi Red Team**. |
 | 6 | **Andi** | Re-Test & Verification | `test_normal_upload.py` | Mengulang seluruh skenario serangan ke `v2-hardened` untuk memastikan penolakan (HTTP `401`/`403`) tercatat di SOC, serta memverifikasi upload PNG sah tetap berjalan. |
 
 ---
