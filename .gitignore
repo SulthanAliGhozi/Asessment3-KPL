@@ -1,0 +1,30 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# ===== Blue Team =====
+# Database & log auto-generated oleh aplikasi (init_db)
+blue-team/v1-vulnerable/portal.db
+blue-team/v1-vulnerable/uploads/*
+!blue-team/v1-vulnerable/uploads/.gitkeep
+
+# v2-hardened
+blue-team/v2-hardened/safe_uploads/*
+!blue-team/v2-hardened/safe_uploads/.gitkeep
+blue-team/v2-hardened/portal.db
+blue-team/v2-hardened/portal.db-wal
+blue-team/v2-hardened/portal.db-shm
+blue-team/v2-hardened/security.log
+
+# ===== Red Team =====
+# Hasil operasi (generated files)
+red-team/cookie.txt
+red-team/webshell_url.txt
+red-team/stolen_portal.db
+red-team/stolen_credentials.txt
+
+# ===== PHP =====
+*.php~
+*.php.backup
+*.log

@@ -1,0 +1,2 @@
+# Python dependencies untuk Red Team PoC & testing scripts
+requests
